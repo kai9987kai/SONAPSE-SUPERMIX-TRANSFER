@@ -1,0 +1,1802 @@
+[
+  {
+    "seed": 101,
+    "split": "validation",
+    "arm": "random_walk",
+    "regime": "clean",
+    "success": 0.08203125,
+    "bytes": 580
+  },
+  {
+    "seed": 101,
+    "split": "validation",
+    "arm": "random_walk",
+    "regime": "noise_5",
+    "success": 0.076171875,
+    "bytes": 580
+  },
+  {
+    "seed": 101,
+    "split": "validation",
+    "arm": "random_walk",
+    "regime": "noise_10",
+    "success": 0.076171875,
+    "bytes": 580
+  },
+  {
+    "seed": 101,
+    "split": "validation",
+    "arm": "random_walk",
+    "regime": "inverted_col",
+    "success": 0.08203125,
+    "bytes": 580
+  },
+  {
+    "seed": 101,
+    "split": "validation",
+    "arm": "random_walk",
+    "regime": "delay_1",
+    "success": 0.08203125,
+    "bytes": 580
+  },
+  {
+    "seed": 101,
+    "split": "validation",
+    "arm": "mapper_expert",
+    "regime": "clean",
+    "success": 0.44921875,
+    "bytes": 580
+  },
+  {
+    "seed": 101,
+    "split": "validation",
+    "arm": "mapper_expert",
+    "regime": "noise_5",
+    "success": 0.392578125,
+    "bytes": 580
+  },
+  {
+    "seed": 101,
+    "split": "validation",
+    "arm": "mapper_expert",
+    "regime": "noise_10",
+    "success": 0.322265625,
+    "bytes": 580
+  },
+  {
+    "seed": 101,
+    "split": "validation",
+    "arm": "mapper_expert",
+    "regime": "inverted_col",
+    "success": 0.26953125,
+    "bytes": 580
+  },
+  {
+    "seed": 101,
+    "split": "validation",
+    "arm": "mapper_expert",
+    "regime": "delay_1",
+    "success": 0.416015625,
+    "bytes": 580
+  },
+  {
+    "seed": 101,
+    "split": "validation",
+    "arm": "reset_state",
+    "regime": "clean",
+    "success": 0.193359375,
+    "bytes": 5612
+  },
+  {
+    "seed": 101,
+    "split": "validation",
+    "arm": "reset_state",
+    "regime": "noise_5",
+    "success": 0.265625,
+    "bytes": 5612
+  },
+  {
+    "seed": 101,
+    "split": "validation",
+    "arm": "reset_state",
+    "regime": "noise_10",
+    "success": 0.244140625,
+    "bytes": 5612
+  },
+  {
+    "seed": 101,
+    "split": "validation",
+    "arm": "reset_state",
+    "regime": "inverted_col",
+    "success": 0.07421875,
+    "bytes": 5612
+  },
+  {
+    "seed": 101,
+    "split": "validation",
+    "arm": "reset_state",
+    "regime": "delay_1",
+    "success": 0.25390625,
+    "bytes": 5612
+  },
+  {
+    "seed": 101,
+    "split": "validation",
+    "arm": "byte_matched_gru",
+    "regime": "clean",
+    "success": 0.603515625,
+    "bytes": 5612
+  },
+  {
+    "seed": 101,
+    "split": "validation",
+    "arm": "byte_matched_gru",
+    "regime": "noise_5",
+    "success": 0.474609375,
+    "bytes": 5612
+  },
+  {
+    "seed": 101,
+    "split": "validation",
+    "arm": "byte_matched_gru",
+    "regime": "noise_10",
+    "success": 0.373046875,
+    "bytes": 5612
+  },
+  {
+    "seed": 101,
+    "split": "validation",
+    "arm": "byte_matched_gru",
+    "regime": "inverted_col",
+    "success": 0.365234375,
+    "bytes": 5612
+  },
+  {
+    "seed": 101,
+    "split": "validation",
+    "arm": "byte_matched_gru",
+    "regime": "delay_1",
+    "success": 0.517578125,
+    "bytes": 5612
+  },
+  {
+    "seed": 101,
+    "split": "validation",
+    "arm": "native_ceiling",
+    "regime": "clean",
+    "success": 0.400390625,
+    "bytes": 5612
+  },
+  {
+    "seed": 101,
+    "split": "validation",
+    "arm": "native_ceiling",
+    "regime": "noise_5",
+    "success": 0.337890625,
+    "bytes": 5612
+  },
+  {
+    "seed": 101,
+    "split": "validation",
+    "arm": "native_ceiling",
+    "regime": "noise_10",
+    "success": 0.232421875,
+    "bytes": 5612
+  },
+  {
+    "seed": 101,
+    "split": "validation",
+    "arm": "native_ceiling",
+    "regime": "inverted_col",
+    "success": 0.169921875,
+    "bytes": 5612
+  },
+  {
+    "seed": 101,
+    "split": "validation",
+    "arm": "native_ceiling",
+    "regime": "delay_1",
+    "success": 0.39453125,
+    "bytes": 5612
+  },
+  {
+    "seed": 101,
+    "split": "validation",
+    "arm": "recon_transfer",
+    "regime": "clean",
+    "success": 0.3359375,
+    "bytes": 6236
+  },
+  {
+    "seed": 101,
+    "split": "validation",
+    "arm": "recon_transfer",
+    "regime": "noise_5",
+    "success": 0.384765625,
+    "bytes": 6236
+  },
+  {
+    "seed": 101,
+    "split": "validation",
+    "arm": "recon_transfer",
+    "regime": "noise_10",
+    "success": 0.306640625,
+    "bytes": 6236
+  },
+  {
+    "seed": 101,
+    "split": "validation",
+    "arm": "recon_transfer",
+    "regime": "inverted_col",
+    "success": 0.244140625,
+    "bytes": 6236
+  },
+  {
+    "seed": 101,
+    "split": "validation",
+    "arm": "recon_transfer",
+    "regime": "delay_1",
+    "success": 0.37109375,
+    "bytes": 6236
+  },
+  {
+    "seed": 101,
+    "split": "validation",
+    "arm": "jepa_transfer",
+    "regime": "clean",
+    "success": 0.2421875,
+    "bytes": 6236
+  },
+  {
+    "seed": 101,
+    "split": "validation",
+    "arm": "jepa_transfer",
+    "regime": "noise_5",
+    "success": 0.259765625,
+    "bytes": 6236
+  },
+  {
+    "seed": 101,
+    "split": "validation",
+    "arm": "jepa_transfer",
+    "regime": "noise_10",
+    "success": 0.265625,
+    "bytes": 6236
+  },
+  {
+    "seed": 101,
+    "split": "validation",
+    "arm": "jepa_transfer",
+    "regime": "inverted_col",
+    "success": 0.12890625,
+    "bytes": 6236
+  },
+  {
+    "seed": 101,
+    "split": "validation",
+    "arm": "jepa_transfer",
+    "regime": "delay_1",
+    "success": 0.298828125,
+    "bytes": 6236
+  },
+  {
+    "seed": 101,
+    "split": "validation",
+    "arm": "shuffled_adapter",
+    "regime": "clean",
+    "success": 0.05859375,
+    "bytes": 6236
+  },
+  {
+    "seed": 101,
+    "split": "validation",
+    "arm": "shuffled_adapter",
+    "regime": "noise_5",
+    "success": 0.0859375,
+    "bytes": 6236
+  },
+  {
+    "seed": 101,
+    "split": "validation",
+    "arm": "shuffled_adapter",
+    "regime": "noise_10",
+    "success": 0.099609375,
+    "bytes": 6236
+  },
+  {
+    "seed": 101,
+    "split": "validation",
+    "arm": "shuffled_adapter",
+    "regime": "inverted_col",
+    "success": 0.056640625,
+    "bytes": 6236
+  },
+  {
+    "seed": 101,
+    "split": "validation",
+    "arm": "shuffled_adapter",
+    "regime": "delay_1",
+    "success": 0.05859375,
+    "bytes": 6236
+  },
+  {
+    "seed": 101,
+    "split": "validation",
+    "arm": "recon_transfer_m01",
+    "regime": "clean",
+    "success": 0.3359375,
+    "bytes": 6428
+  },
+  {
+    "seed": 101,
+    "split": "validation",
+    "arm": "recon_transfer_m01",
+    "regime": "noise_5",
+    "success": 0.384765625,
+    "bytes": 6428
+  },
+  {
+    "seed": 101,
+    "split": "validation",
+    "arm": "recon_transfer_m01",
+    "regime": "noise_10",
+    "success": 0.306640625,
+    "bytes": 6428
+  },
+  {
+    "seed": 101,
+    "split": "validation",
+    "arm": "recon_transfer_m01",
+    "regime": "inverted_col",
+    "success": 0.244140625,
+    "bytes": 6428
+  },
+  {
+    "seed": 101,
+    "split": "validation",
+    "arm": "recon_transfer_m01",
+    "regime": "delay_1",
+    "success": 0.37109375,
+    "bytes": 6428
+  },
+  {
+    "seed": 202,
+    "split": "validation",
+    "arm": "random_walk",
+    "regime": "clean",
+    "success": 0.10546875,
+    "bytes": 580
+  },
+  {
+    "seed": 202,
+    "split": "validation",
+    "arm": "random_walk",
+    "regime": "noise_5",
+    "success": 0.08984375,
+    "bytes": 580
+  },
+  {
+    "seed": 202,
+    "split": "validation",
+    "arm": "random_walk",
+    "regime": "noise_10",
+    "success": 0.08984375,
+    "bytes": 580
+  },
+  {
+    "seed": 202,
+    "split": "validation",
+    "arm": "random_walk",
+    "regime": "inverted_col",
+    "success": 0.10546875,
+    "bytes": 580
+  },
+  {
+    "seed": 202,
+    "split": "validation",
+    "arm": "random_walk",
+    "regime": "delay_1",
+    "success": 0.10546875,
+    "bytes": 580
+  },
+  {
+    "seed": 202,
+    "split": "validation",
+    "arm": "mapper_expert",
+    "regime": "clean",
+    "success": 0.43359375,
+    "bytes": 580
+  },
+  {
+    "seed": 202,
+    "split": "validation",
+    "arm": "mapper_expert",
+    "regime": "noise_5",
+    "success": 0.388671875,
+    "bytes": 580
+  },
+  {
+    "seed": 202,
+    "split": "validation",
+    "arm": "mapper_expert",
+    "regime": "noise_10",
+    "success": 0.3046875,
+    "bytes": 580
+  },
+  {
+    "seed": 202,
+    "split": "validation",
+    "arm": "mapper_expert",
+    "regime": "inverted_col",
+    "success": 0.267578125,
+    "bytes": 580
+  },
+  {
+    "seed": 202,
+    "split": "validation",
+    "arm": "mapper_expert",
+    "regime": "delay_1",
+    "success": 0.400390625,
+    "bytes": 580
+  },
+  {
+    "seed": 202,
+    "split": "validation",
+    "arm": "reset_state",
+    "regime": "clean",
+    "success": 0.271484375,
+    "bytes": 5612
+  },
+  {
+    "seed": 202,
+    "split": "validation",
+    "arm": "reset_state",
+    "regime": "noise_5",
+    "success": 0.283203125,
+    "bytes": 5612
+  },
+  {
+    "seed": 202,
+    "split": "validation",
+    "arm": "reset_state",
+    "regime": "noise_10",
+    "success": 0.283203125,
+    "bytes": 5612
+  },
+  {
+    "seed": 202,
+    "split": "validation",
+    "arm": "reset_state",
+    "regime": "inverted_col",
+    "success": 0.171875,
+    "bytes": 5612
+  },
+  {
+    "seed": 202,
+    "split": "validation",
+    "arm": "reset_state",
+    "regime": "delay_1",
+    "success": 0.26171875,
+    "bytes": 5612
+  },
+  {
+    "seed": 202,
+    "split": "validation",
+    "arm": "byte_matched_gru",
+    "regime": "clean",
+    "success": 0.650390625,
+    "bytes": 5612
+  },
+  {
+    "seed": 202,
+    "split": "validation",
+    "arm": "byte_matched_gru",
+    "regime": "noise_5",
+    "success": 0.599609375,
+    "bytes": 5612
+  },
+  {
+    "seed": 202,
+    "split": "validation",
+    "arm": "byte_matched_gru",
+    "regime": "noise_10",
+    "success": 0.490234375,
+    "bytes": 5612
+  },
+  {
+    "seed": 202,
+    "split": "validation",
+    "arm": "byte_matched_gru",
+    "regime": "inverted_col",
+    "success": 0.3359375,
+    "bytes": 5612
+  },
+  {
+    "seed": 202,
+    "split": "validation",
+    "arm": "byte_matched_gru",
+    "regime": "delay_1",
+    "success": 0.54296875,
+    "bytes": 5612
+  },
+  {
+    "seed": 202,
+    "split": "validation",
+    "arm": "native_ceiling",
+    "regime": "clean",
+    "success": 0.458984375,
+    "bytes": 5612
+  },
+  {
+    "seed": 202,
+    "split": "validation",
+    "arm": "native_ceiling",
+    "regime": "noise_5",
+    "success": 0.423828125,
+    "bytes": 5612
+  },
+  {
+    "seed": 202,
+    "split": "validation",
+    "arm": "native_ceiling",
+    "regime": "noise_10",
+    "success": 0.34375,
+    "bytes": 5612
+  },
+  {
+    "seed": 202,
+    "split": "validation",
+    "arm": "native_ceiling",
+    "regime": "inverted_col",
+    "success": 0.427734375,
+    "bytes": 5612
+  },
+  {
+    "seed": 202,
+    "split": "validation",
+    "arm": "native_ceiling",
+    "regime": "delay_1",
+    "success": 0.40625,
+    "bytes": 5612
+  },
+  {
+    "seed": 202,
+    "split": "validation",
+    "arm": "recon_transfer",
+    "regime": "clean",
+    "success": 0.259765625,
+    "bytes": 6236
+  },
+  {
+    "seed": 202,
+    "split": "validation",
+    "arm": "recon_transfer",
+    "regime": "noise_5",
+    "success": 0.32421875,
+    "bytes": 6236
+  },
+  {
+    "seed": 202,
+    "split": "validation",
+    "arm": "recon_transfer",
+    "regime": "noise_10",
+    "success": 0.263671875,
+    "bytes": 6236
+  },
+  {
+    "seed": 202,
+    "split": "validation",
+    "arm": "recon_transfer",
+    "regime": "inverted_col",
+    "success": 0.158203125,
+    "bytes": 6236
+  },
+  {
+    "seed": 202,
+    "split": "validation",
+    "arm": "recon_transfer",
+    "regime": "delay_1",
+    "success": 0.294921875,
+    "bytes": 6236
+  },
+  {
+    "seed": 202,
+    "split": "validation",
+    "arm": "jepa_transfer",
+    "regime": "clean",
+    "success": 0.265625,
+    "bytes": 6236
+  },
+  {
+    "seed": 202,
+    "split": "validation",
+    "arm": "jepa_transfer",
+    "regime": "noise_5",
+    "success": 0.26953125,
+    "bytes": 6236
+  },
+  {
+    "seed": 202,
+    "split": "validation",
+    "arm": "jepa_transfer",
+    "regime": "noise_10",
+    "success": 0.2421875,
+    "bytes": 6236
+  },
+  {
+    "seed": 202,
+    "split": "validation",
+    "arm": "jepa_transfer",
+    "regime": "inverted_col",
+    "success": 0.08203125,
+    "bytes": 6236
+  },
+  {
+    "seed": 202,
+    "split": "validation",
+    "arm": "jepa_transfer",
+    "regime": "delay_1",
+    "success": 0.2734375,
+    "bytes": 6236
+  },
+  {
+    "seed": 202,
+    "split": "validation",
+    "arm": "shuffled_adapter",
+    "regime": "clean",
+    "success": 0.1484375,
+    "bytes": 6236
+  },
+  {
+    "seed": 202,
+    "split": "validation",
+    "arm": "shuffled_adapter",
+    "regime": "noise_5",
+    "success": 0.185546875,
+    "bytes": 6236
+  },
+  {
+    "seed": 202,
+    "split": "validation",
+    "arm": "shuffled_adapter",
+    "regime": "noise_10",
+    "success": 0.162109375,
+    "bytes": 6236
+  },
+  {
+    "seed": 202,
+    "split": "validation",
+    "arm": "shuffled_adapter",
+    "regime": "inverted_col",
+    "success": 0.158203125,
+    "bytes": 6236
+  },
+  {
+    "seed": 202,
+    "split": "validation",
+    "arm": "shuffled_adapter",
+    "regime": "delay_1",
+    "success": 0.125,
+    "bytes": 6236
+  },
+  {
+    "seed": 202,
+    "split": "validation",
+    "arm": "recon_transfer_m01",
+    "regime": "clean",
+    "success": 0.259765625,
+    "bytes": 6428
+  },
+  {
+    "seed": 202,
+    "split": "validation",
+    "arm": "recon_transfer_m01",
+    "regime": "noise_5",
+    "success": 0.32421875,
+    "bytes": 6428
+  },
+  {
+    "seed": 202,
+    "split": "validation",
+    "arm": "recon_transfer_m01",
+    "regime": "noise_10",
+    "success": 0.263671875,
+    "bytes": 6428
+  },
+  {
+    "seed": 202,
+    "split": "validation",
+    "arm": "recon_transfer_m01",
+    "regime": "inverted_col",
+    "success": 0.158203125,
+    "bytes": 6428
+  },
+  {
+    "seed": 202,
+    "split": "validation",
+    "arm": "recon_transfer_m01",
+    "regime": "delay_1",
+    "success": 0.294921875,
+    "bytes": 6428
+  },
+  {
+    "seed": 303,
+    "split": "validation",
+    "arm": "random_walk",
+    "regime": "clean",
+    "success": 0.09375,
+    "bytes": 580
+  },
+  {
+    "seed": 303,
+    "split": "validation",
+    "arm": "random_walk",
+    "regime": "noise_5",
+    "success": 0.107421875,
+    "bytes": 580
+  },
+  {
+    "seed": 303,
+    "split": "validation",
+    "arm": "random_walk",
+    "regime": "noise_10",
+    "success": 0.107421875,
+    "bytes": 580
+  },
+  {
+    "seed": 303,
+    "split": "validation",
+    "arm": "random_walk",
+    "regime": "inverted_col",
+    "success": 0.09375,
+    "bytes": 580
+  },
+  {
+    "seed": 303,
+    "split": "validation",
+    "arm": "random_walk",
+    "regime": "delay_1",
+    "success": 0.09375,
+    "bytes": 580
+  },
+  {
+    "seed": 303,
+    "split": "validation",
+    "arm": "mapper_expert",
+    "regime": "clean",
+    "success": 0.427734375,
+    "bytes": 580
+  },
+  {
+    "seed": 303,
+    "split": "validation",
+    "arm": "mapper_expert",
+    "regime": "noise_5",
+    "success": 0.375,
+    "bytes": 580
+  },
+  {
+    "seed": 303,
+    "split": "validation",
+    "arm": "mapper_expert",
+    "regime": "noise_10",
+    "success": 0.341796875,
+    "bytes": 580
+  },
+  {
+    "seed": 303,
+    "split": "validation",
+    "arm": "mapper_expert",
+    "regime": "inverted_col",
+    "success": 0.25,
+    "bytes": 580
+  },
+  {
+    "seed": 303,
+    "split": "validation",
+    "arm": "mapper_expert",
+    "regime": "delay_1",
+    "success": 0.419921875,
+    "bytes": 580
+  },
+  {
+    "seed": 303,
+    "split": "validation",
+    "arm": "reset_state",
+    "regime": "clean",
+    "success": 0.02734375,
+    "bytes": 5612
+  },
+  {
+    "seed": 303,
+    "split": "validation",
+    "arm": "reset_state",
+    "regime": "noise_5",
+    "success": 0.091796875,
+    "bytes": 5612
+  },
+  {
+    "seed": 303,
+    "split": "validation",
+    "arm": "reset_state",
+    "regime": "noise_10",
+    "success": 0.091796875,
+    "bytes": 5612
+  },
+  {
+    "seed": 303,
+    "split": "validation",
+    "arm": "reset_state",
+    "regime": "inverted_col",
+    "success": 0.013671875,
+    "bytes": 5612
+  },
+  {
+    "seed": 303,
+    "split": "validation",
+    "arm": "reset_state",
+    "regime": "delay_1",
+    "success": 0.07421875,
+    "bytes": 5612
+  },
+  {
+    "seed": 303,
+    "split": "validation",
+    "arm": "byte_matched_gru",
+    "regime": "clean",
+    "success": 0.544921875,
+    "bytes": 5612
+  },
+  {
+    "seed": 303,
+    "split": "validation",
+    "arm": "byte_matched_gru",
+    "regime": "noise_5",
+    "success": 0.505859375,
+    "bytes": 5612
+  },
+  {
+    "seed": 303,
+    "split": "validation",
+    "arm": "byte_matched_gru",
+    "regime": "noise_10",
+    "success": 0.44140625,
+    "bytes": 5612
+  },
+  {
+    "seed": 303,
+    "split": "validation",
+    "arm": "byte_matched_gru",
+    "regime": "inverted_col",
+    "success": 0.21484375,
+    "bytes": 5612
+  },
+  {
+    "seed": 303,
+    "split": "validation",
+    "arm": "byte_matched_gru",
+    "regime": "delay_1",
+    "success": 0.4765625,
+    "bytes": 5612
+  },
+  {
+    "seed": 303,
+    "split": "validation",
+    "arm": "native_ceiling",
+    "regime": "clean",
+    "success": 0.51171875,
+    "bytes": 5612
+  },
+  {
+    "seed": 303,
+    "split": "validation",
+    "arm": "native_ceiling",
+    "regime": "noise_5",
+    "success": 0.484375,
+    "bytes": 5612
+  },
+  {
+    "seed": 303,
+    "split": "validation",
+    "arm": "native_ceiling",
+    "regime": "noise_10",
+    "success": 0.41796875,
+    "bytes": 5612
+  },
+  {
+    "seed": 303,
+    "split": "validation",
+    "arm": "native_ceiling",
+    "regime": "inverted_col",
+    "success": 0.416015625,
+    "bytes": 5612
+  },
+  {
+    "seed": 303,
+    "split": "validation",
+    "arm": "native_ceiling",
+    "regime": "delay_1",
+    "success": 0.453125,
+    "bytes": 5612
+  },
+  {
+    "seed": 303,
+    "split": "validation",
+    "arm": "recon_transfer",
+    "regime": "clean",
+    "success": 0.345703125,
+    "bytes": 6236
+  },
+  {
+    "seed": 303,
+    "split": "validation",
+    "arm": "recon_transfer",
+    "regime": "noise_5",
+    "success": 0.3984375,
+    "bytes": 6236
+  },
+  {
+    "seed": 303,
+    "split": "validation",
+    "arm": "recon_transfer",
+    "regime": "noise_10",
+    "success": 0.37109375,
+    "bytes": 6236
+  },
+  {
+    "seed": 303,
+    "split": "validation",
+    "arm": "recon_transfer",
+    "regime": "inverted_col",
+    "success": 0.3046875,
+    "bytes": 6236
+  },
+  {
+    "seed": 303,
+    "split": "validation",
+    "arm": "recon_transfer",
+    "regime": "delay_1",
+    "success": 0.373046875,
+    "bytes": 6236
+  },
+  {
+    "seed": 303,
+    "split": "validation",
+    "arm": "jepa_transfer",
+    "regime": "clean",
+    "success": 0.318359375,
+    "bytes": 6236
+  },
+  {
+    "seed": 303,
+    "split": "validation",
+    "arm": "jepa_transfer",
+    "regime": "noise_5",
+    "success": 0.373046875,
+    "bytes": 6236
+  },
+  {
+    "seed": 303,
+    "split": "validation",
+    "arm": "jepa_transfer",
+    "regime": "noise_10",
+    "success": 0.3828125,
+    "bytes": 6236
+  },
+  {
+    "seed": 303,
+    "split": "validation",
+    "arm": "jepa_transfer",
+    "regime": "inverted_col",
+    "success": 0.228515625,
+    "bytes": 6236
+  },
+  {
+    "seed": 303,
+    "split": "validation",
+    "arm": "jepa_transfer",
+    "regime": "delay_1",
+    "success": 0.326171875,
+    "bytes": 6236
+  },
+  {
+    "seed": 303,
+    "split": "validation",
+    "arm": "shuffled_adapter",
+    "regime": "clean",
+    "success": 0.091796875,
+    "bytes": 6236
+  },
+  {
+    "seed": 303,
+    "split": "validation",
+    "arm": "shuffled_adapter",
+    "regime": "noise_5",
+    "success": 0.12109375,
+    "bytes": 6236
+  },
+  {
+    "seed": 303,
+    "split": "validation",
+    "arm": "shuffled_adapter",
+    "regime": "noise_10",
+    "success": 0.1171875,
+    "bytes": 6236
+  },
+  {
+    "seed": 303,
+    "split": "validation",
+    "arm": "shuffled_adapter",
+    "regime": "inverted_col",
+    "success": 0.09375,
+    "bytes": 6236
+  },
+  {
+    "seed": 303,
+    "split": "validation",
+    "arm": "shuffled_adapter",
+    "regime": "delay_1",
+    "success": 0.125,
+    "bytes": 6236
+  },
+  {
+    "seed": 303,
+    "split": "validation",
+    "arm": "recon_transfer_m01",
+    "regime": "clean",
+    "success": 0.345703125,
+    "bytes": 6428
+  },
+  {
+    "seed": 303,
+    "split": "validation",
+    "arm": "recon_transfer_m01",
+    "regime": "noise_5",
+    "success": 0.3984375,
+    "bytes": 6428
+  },
+  {
+    "seed": 303,
+    "split": "validation",
+    "arm": "recon_transfer_m01",
+    "regime": "noise_10",
+    "success": 0.37109375,
+    "bytes": 6428
+  },
+  {
+    "seed": 303,
+    "split": "validation",
+    "arm": "recon_transfer_m01",
+    "regime": "inverted_col",
+    "success": 0.3046875,
+    "bytes": 6428
+  },
+  {
+    "seed": 303,
+    "split": "validation",
+    "arm": "recon_transfer_m01",
+    "regime": "delay_1",
+    "success": 0.373046875,
+    "bytes": 6428
+  },
+  {
+    "seed": 404,
+    "split": "validation",
+    "arm": "random_walk",
+    "regime": "clean",
+    "success": 0.1171875,
+    "bytes": 580
+  },
+  {
+    "seed": 404,
+    "split": "validation",
+    "arm": "random_walk",
+    "regime": "noise_5",
+    "success": 0.109375,
+    "bytes": 580
+  },
+  {
+    "seed": 404,
+    "split": "validation",
+    "arm": "random_walk",
+    "regime": "noise_10",
+    "success": 0.109375,
+    "bytes": 580
+  },
+  {
+    "seed": 404,
+    "split": "validation",
+    "arm": "random_walk",
+    "regime": "inverted_col",
+    "success": 0.1171875,
+    "bytes": 580
+  },
+  {
+    "seed": 404,
+    "split": "validation",
+    "arm": "random_walk",
+    "regime": "delay_1",
+    "success": 0.1171875,
+    "bytes": 580
+  },
+  {
+    "seed": 404,
+    "split": "validation",
+    "arm": "mapper_expert",
+    "regime": "clean",
+    "success": 0.447265625,
+    "bytes": 580
+  },
+  {
+    "seed": 404,
+    "split": "validation",
+    "arm": "mapper_expert",
+    "regime": "noise_5",
+    "success": 0.3671875,
+    "bytes": 580
+  },
+  {
+    "seed": 404,
+    "split": "validation",
+    "arm": "mapper_expert",
+    "regime": "noise_10",
+    "success": 0.294921875,
+    "bytes": 580
+  },
+  {
+    "seed": 404,
+    "split": "validation",
+    "arm": "mapper_expert",
+    "regime": "inverted_col",
+    "success": 0.26171875,
+    "bytes": 580
+  },
+  {
+    "seed": 404,
+    "split": "validation",
+    "arm": "mapper_expert",
+    "regime": "delay_1",
+    "success": 0.4140625,
+    "bytes": 580
+  },
+  {
+    "seed": 404,
+    "split": "validation",
+    "arm": "reset_state",
+    "regime": "clean",
+    "success": 0.1953125,
+    "bytes": 5612
+  },
+  {
+    "seed": 404,
+    "split": "validation",
+    "arm": "reset_state",
+    "regime": "noise_5",
+    "success": 0.224609375,
+    "bytes": 5612
+  },
+  {
+    "seed": 404,
+    "split": "validation",
+    "arm": "reset_state",
+    "regime": "noise_10",
+    "success": 0.25,
+    "bytes": 5612
+  },
+  {
+    "seed": 404,
+    "split": "validation",
+    "arm": "reset_state",
+    "regime": "inverted_col",
+    "success": 0.021484375,
+    "bytes": 5612
+  },
+  {
+    "seed": 404,
+    "split": "validation",
+    "arm": "reset_state",
+    "regime": "delay_1",
+    "success": 0.177734375,
+    "bytes": 5612
+  },
+  {
+    "seed": 404,
+    "split": "validation",
+    "arm": "byte_matched_gru",
+    "regime": "clean",
+    "success": 0.595703125,
+    "bytes": 5612
+  },
+  {
+    "seed": 404,
+    "split": "validation",
+    "arm": "byte_matched_gru",
+    "regime": "noise_5",
+    "success": 0.607421875,
+    "bytes": 5612
+  },
+  {
+    "seed": 404,
+    "split": "validation",
+    "arm": "byte_matched_gru",
+    "regime": "noise_10",
+    "success": 0.513671875,
+    "bytes": 5612
+  },
+  {
+    "seed": 404,
+    "split": "validation",
+    "arm": "byte_matched_gru",
+    "regime": "inverted_col",
+    "success": 0.3984375,
+    "bytes": 5612
+  },
+  {
+    "seed": 404,
+    "split": "validation",
+    "arm": "byte_matched_gru",
+    "regime": "delay_1",
+    "success": 0.548828125,
+    "bytes": 5612
+  },
+  {
+    "seed": 404,
+    "split": "validation",
+    "arm": "native_ceiling",
+    "regime": "clean",
+    "success": 0.390625,
+    "bytes": 5612
+  },
+  {
+    "seed": 404,
+    "split": "validation",
+    "arm": "native_ceiling",
+    "regime": "noise_5",
+    "success": 0.36328125,
+    "bytes": 5612
+  },
+  {
+    "seed": 404,
+    "split": "validation",
+    "arm": "native_ceiling",
+    "regime": "noise_10",
+    "success": 0.3203125,
+    "bytes": 5612
+  },
+  {
+    "seed": 404,
+    "split": "validation",
+    "arm": "native_ceiling",
+    "regime": "inverted_col",
+    "success": 0.193359375,
+    "bytes": 5612
+  },
+  {
+    "seed": 404,
+    "split": "validation",
+    "arm": "native_ceiling",
+    "regime": "delay_1",
+    "success": 0.296875,
+    "bytes": 5612
+  },
+  {
+    "seed": 404,
+    "split": "validation",
+    "arm": "recon_transfer",
+    "regime": "clean",
+    "success": 0.212890625,
+    "bytes": 6236
+  },
+  {
+    "seed": 404,
+    "split": "validation",
+    "arm": "recon_transfer",
+    "regime": "noise_5",
+    "success": 0.22265625,
+    "bytes": 6236
+  },
+  {
+    "seed": 404,
+    "split": "validation",
+    "arm": "recon_transfer",
+    "regime": "noise_10",
+    "success": 0.2265625,
+    "bytes": 6236
+  },
+  {
+    "seed": 404,
+    "split": "validation",
+    "arm": "recon_transfer",
+    "regime": "inverted_col",
+    "success": 0.12109375,
+    "bytes": 6236
+  },
+  {
+    "seed": 404,
+    "split": "validation",
+    "arm": "recon_transfer",
+    "regime": "delay_1",
+    "success": 0.23046875,
+    "bytes": 6236
+  },
+  {
+    "seed": 404,
+    "split": "validation",
+    "arm": "jepa_transfer",
+    "regime": "clean",
+    "success": 0.150390625,
+    "bytes": 6236
+  },
+  {
+    "seed": 404,
+    "split": "validation",
+    "arm": "jepa_transfer",
+    "regime": "noise_5",
+    "success": 0.203125,
+    "bytes": 6236
+  },
+  {
+    "seed": 404,
+    "split": "validation",
+    "arm": "jepa_transfer",
+    "regime": "noise_10",
+    "success": 0.25390625,
+    "bytes": 6236
+  },
+  {
+    "seed": 404,
+    "split": "validation",
+    "arm": "jepa_transfer",
+    "regime": "inverted_col",
+    "success": 0.10546875,
+    "bytes": 6236
+  },
+  {
+    "seed": 404,
+    "split": "validation",
+    "arm": "jepa_transfer",
+    "regime": "delay_1",
+    "success": 0.173828125,
+    "bytes": 6236
+  },
+  {
+    "seed": 404,
+    "split": "validation",
+    "arm": "shuffled_adapter",
+    "regime": "clean",
+    "success": 0.130859375,
+    "bytes": 6236
+  },
+  {
+    "seed": 404,
+    "split": "validation",
+    "arm": "shuffled_adapter",
+    "regime": "noise_5",
+    "success": 0.12890625,
+    "bytes": 6236
+  },
+  {
+    "seed": 404,
+    "split": "validation",
+    "arm": "shuffled_adapter",
+    "regime": "noise_10",
+    "success": 0.146484375,
+    "bytes": 6236
+  },
+  {
+    "seed": 404,
+    "split": "validation",
+    "arm": "shuffled_adapter",
+    "regime": "inverted_col",
+    "success": 0.1640625,
+    "bytes": 6236
+  },
+  {
+    "seed": 404,
+    "split": "validation",
+    "arm": "shuffled_adapter",
+    "regime": "delay_1",
+    "success": 0.109375,
+    "bytes": 6236
+  },
+  {
+    "seed": 404,
+    "split": "validation",
+    "arm": "recon_transfer_m01",
+    "regime": "clean",
+    "success": 0.212890625,
+    "bytes": 6428
+  },
+  {
+    "seed": 404,
+    "split": "validation",
+    "arm": "recon_transfer_m01",
+    "regime": "noise_5",
+    "success": 0.22265625,
+    "bytes": 6428
+  },
+  {
+    "seed": 404,
+    "split": "validation",
+    "arm": "recon_transfer_m01",
+    "regime": "noise_10",
+    "success": 0.2265625,
+    "bytes": 6428
+  },
+  {
+    "seed": 404,
+    "split": "validation",
+    "arm": "recon_transfer_m01",
+    "regime": "inverted_col",
+    "success": 0.12109375,
+    "bytes": 6428
+  },
+  {
+    "seed": 404,
+    "split": "validation",
+    "arm": "recon_transfer_m01",
+    "regime": "delay_1",
+    "success": 0.23046875,
+    "bytes": 6428
+  },
+  {
+    "seed": 505,
+    "split": "validation",
+    "arm": "random_walk",
+    "regime": "clean",
+    "success": 0.119140625,
+    "bytes": 580
+  },
+  {
+    "seed": 505,
+    "split": "validation",
+    "arm": "random_walk",
+    "regime": "noise_5",
+    "success": 0.08984375,
+    "bytes": 580
+  },
+  {
+    "seed": 505,
+    "split": "validation",
+    "arm": "random_walk",
+    "regime": "noise_10",
+    "success": 0.08984375,
+    "bytes": 580
+  },
+  {
+    "seed": 505,
+    "split": "validation",
+    "arm": "random_walk",
+    "regime": "inverted_col",
+    "success": 0.119140625,
+    "bytes": 580
+  },
+  {
+    "seed": 505,
+    "split": "validation",
+    "arm": "random_walk",
+    "regime": "delay_1",
+    "success": 0.119140625,
+    "bytes": 580
+  },
+  {
+    "seed": 505,
+    "split": "validation",
+    "arm": "mapper_expert",
+    "regime": "clean",
+    "success": 0.47265625,
+    "bytes": 580
+  },
+  {
+    "seed": 505,
+    "split": "validation",
+    "arm": "mapper_expert",
+    "regime": "noise_5",
+    "success": 0.388671875,
+    "bytes": 580
+  },
+  {
+    "seed": 505,
+    "split": "validation",
+    "arm": "mapper_expert",
+    "regime": "noise_10",
+    "success": 0.322265625,
+    "bytes": 580
+  },
+  {
+    "seed": 505,
+    "split": "validation",
+    "arm": "mapper_expert",
+    "regime": "inverted_col",
+    "success": 0.265625,
+    "bytes": 580
+  },
+  {
+    "seed": 505,
+    "split": "validation",
+    "arm": "mapper_expert",
+    "regime": "delay_1",
+    "success": 0.3984375,
+    "bytes": 580
+  },
+  {
+    "seed": 505,
+    "split": "validation",
+    "arm": "reset_state",
+    "regime": "clean",
+    "success": 0.08984375,
+    "bytes": 5612
+  },
+  {
+    "seed": 505,
+    "split": "validation",
+    "arm": "reset_state",
+    "regime": "noise_5",
+    "success": 0.265625,
+    "bytes": 5612
+  },
+  {
+    "seed": 505,
+    "split": "validation",
+    "arm": "reset_state",
+    "regime": "noise_10",
+    "success": 0.228515625,
+    "bytes": 5612
+  },
+  {
+    "seed": 505,
+    "split": "validation",
+    "arm": "reset_state",
+    "regime": "inverted_col",
+    "success": 0.033203125,
+    "bytes": 5612
+  },
+  {
+    "seed": 505,
+    "split": "validation",
+    "arm": "reset_state",
+    "regime": "delay_1",
+    "success": 0.150390625,
+    "bytes": 5612
+  },
+  {
+    "seed": 505,
+    "split": "validation",
+    "arm": "byte_matched_gru",
+    "regime": "clean",
+    "success": 0.58984375,
+    "bytes": 5612
+  },
+  {
+    "seed": 505,
+    "split": "validation",
+    "arm": "byte_matched_gru",
+    "regime": "noise_5",
+    "success": 0.55078125,
+    "bytes": 5612
+  },
+  {
+    "seed": 505,
+    "split": "validation",
+    "arm": "byte_matched_gru",
+    "regime": "noise_10",
+    "success": 0.45703125,
+    "bytes": 5612
+  },
+  {
+    "seed": 505,
+    "split": "validation",
+    "arm": "byte_matched_gru",
+    "regime": "inverted_col",
+    "success": 0.232421875,
+    "bytes": 5612
+  },
+  {
+    "seed": 505,
+    "split": "validation",
+    "arm": "byte_matched_gru",
+    "regime": "delay_1",
+    "success": 0.50390625,
+    "bytes": 5612
+  },
+  {
+    "seed": 505,
+    "split": "validation",
+    "arm": "native_ceiling",
+    "regime": "clean",
+    "success": 0.6796875,
+    "bytes": 5612
+  },
+  {
+    "seed": 505,
+    "split": "validation",
+    "arm": "native_ceiling",
+    "regime": "noise_5",
+    "success": 0.560546875,
+    "bytes": 5612
+  },
+  {
+    "seed": 505,
+    "split": "validation",
+    "arm": "native_ceiling",
+    "regime": "noise_10",
+    "success": 0.521484375,
+    "bytes": 5612
+  },
+  {
+    "seed": 505,
+    "split": "validation",
+    "arm": "native_ceiling",
+    "regime": "inverted_col",
+    "success": 0.287109375,
+    "bytes": 5612
+  },
+  {
+    "seed": 505,
+    "split": "validation",
+    "arm": "native_ceiling",
+    "regime": "delay_1",
+    "success": 0.572265625,
+    "bytes": 5612
+  },
+  {
+    "seed": 505,
+    "split": "validation",
+    "arm": "recon_transfer",
+    "regime": "clean",
+    "success": 0.44921875,
+    "bytes": 6236
+  },
+  {
+    "seed": 505,
+    "split": "validation",
+    "arm": "recon_transfer",
+    "regime": "noise_5",
+    "success": 0.484375,
+    "bytes": 6236
+  },
+  {
+    "seed": 505,
+    "split": "validation",
+    "arm": "recon_transfer",
+    "regime": "noise_10",
+    "success": 0.412109375,
+    "bytes": 6236
+  },
+  {
+    "seed": 505,
+    "split": "validation",
+    "arm": "recon_transfer",
+    "regime": "inverted_col",
+    "success": 0.119140625,
+    "bytes": 6236
+  },
+  {
+    "seed": 505,
+    "split": "validation",
+    "arm": "recon_transfer",
+    "regime": "delay_1",
+    "success": 0.4921875,
+    "bytes": 6236
+  },
+  {
+    "seed": 505,
+    "split": "validation",
+    "arm": "jepa_transfer",
+    "regime": "clean",
+    "success": 0.38671875,
+    "bytes": 6236
+  },
+  {
+    "seed": 505,
+    "split": "validation",
+    "arm": "jepa_transfer",
+    "regime": "noise_5",
+    "success": 0.375,
+    "bytes": 6236
+  },
+  {
+    "seed": 505,
+    "split": "validation",
+    "arm": "jepa_transfer",
+    "regime": "noise_10",
+    "success": 0.345703125,
+    "bytes": 6236
+  },
+  {
+    "seed": 505,
+    "split": "validation",
+    "arm": "jepa_transfer",
+    "regime": "inverted_col",
+    "success": 0.263671875,
+    "bytes": 6236
+  },
+  {
+    "seed": 505,
+    "split": "validation",
+    "arm": "jepa_transfer",
+    "regime": "delay_1",
+    "success": 0.380859375,
+    "bytes": 6236
+  },
+  {
+    "seed": 505,
+    "split": "validation",
+    "arm": "shuffled_adapter",
+    "regime": "clean",
+    "success": 0.0859375,
+    "bytes": 6236
+  },
+  {
+    "seed": 505,
+    "split": "validation",
+    "arm": "shuffled_adapter",
+    "regime": "noise_5",
+    "success": 0.08984375,
+    "bytes": 6236
+  },
+  {
+    "seed": 505,
+    "split": "validation",
+    "arm": "shuffled_adapter",
+    "regime": "noise_10",
+    "success": 0.0859375,
+    "bytes": 6236
+  },
+  {
+    "seed": 505,
+    "split": "validation",
+    "arm": "shuffled_adapter",
+    "regime": "inverted_col",
+    "success": 0.087890625,
+    "bytes": 6236
+  },
+  {
+    "seed": 505,
+    "split": "validation",
+    "arm": "shuffled_adapter",
+    "regime": "delay_1",
+    "success": 0.060546875,
+    "bytes": 6236
+  },
+  {
+    "seed": 505,
+    "split": "validation",
+    "arm": "recon_transfer_m01",
+    "regime": "clean",
+    "success": 0.44921875,
+    "bytes": 6428
+  },
+  {
+    "seed": 505,
+    "split": "validation",
+    "arm": "recon_transfer_m01",
+    "regime": "noise_5",
+    "success": 0.484375,
+    "bytes": 6428
+  },
+  {
+    "seed": 505,
+    "split": "validation",
+    "arm": "recon_transfer_m01",
+    "regime": "noise_10",
+    "success": 0.412109375,
+    "bytes": 6428
+  },
+  {
+    "seed": 505,
+    "split": "validation",
+    "arm": "recon_transfer_m01",
+    "regime": "inverted_col",
+    "success": 0.119140625,
+    "bytes": 6428
+  },
+  {
+    "seed": 505,
+    "split": "validation",
+    "arm": "recon_transfer_m01",
+    "regime": "delay_1",
+    "success": 0.4921875,
+    "bytes": 6428
+  }
+]
